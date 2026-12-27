@@ -54,7 +54,6 @@ def upload_video(token: str, video_path: Path, meta: dict) -> str:
             "title": meta["title"],
             "description": meta["description"],
             "tags": meta.get("tags", []),
-            "categoryId": str(meta.get("categoryId", "27")),
             "defaultLanguage": meta.get("defaultLanguage", "en"),
             "defaultAudioLanguage": meta.get("defaultAudioLanguage", meta.get("defaultLanguage", "en")),
         },
@@ -64,6 +63,8 @@ def upload_video(token: str, video_path: Path, meta: dict) -> str:
             "containsSyntheticMedia": bool(meta.get("containsSyntheticMedia", True)),
         },
     }
+    if meta.get("categoryId"):
+        body["snippet"]["categoryId"] = str(meta["categoryId"])
     if meta.get("publishAt") and body["status"]["privacyStatus"] == "private":
         body["status"]["publishAt"] = meta["publishAt"]
 
@@ -181,9 +182,10 @@ def main():
     args = ap.parse_args()
 
     meta = json.loads(args.metadata.read_text(encoding="utf-8"))
-    total_tag_chars = len(",".join(meta.get("tags", [])))
+    tags = meta.get("tags", [])
+    total_tag_chars = len(",".join(f'"{t}"' if " " in t else t for t in tags))
     if total_tag_chars > 500:
-        raise SystemExit(f"Tags exceed YouTube 500-char limit ({total_tag_chars} chars)")
+        raise SystemExit(f"Tags exceed YouTube 500-char limit ({total_tag_chars} chars including quotes)")
     if not args.video.is_file():
         raise SystemExit(f"Video not found: {args.video}")
 
