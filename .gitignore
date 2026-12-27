@@ -1,0 +1,29 @@
+# Secrets & credentials (NEVER commit)
+.env
+.env.*
+client_secret*.json
+token*.json
+*.pem
+
+# Heavy generated media & build caches
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.aac
+!episodes/**/thumbnail.jpg
+!episodes/**/thumbnail.png
+
+build/
+out/
+dist/
+snaps/
+vo_clips/
+cache/
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
