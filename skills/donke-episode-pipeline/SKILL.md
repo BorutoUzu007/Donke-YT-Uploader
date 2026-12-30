@@ -16,6 +16,9 @@ Use this skill whenever creating, aligning, rendering, packaging, or uploading a
 
 ## End-to-End Steps
 
+### Step 0 — Check Queue State
+Read `episodes/state.json` first to pick the next `planned` episode in `queue` (never duplicate an already uploaded episode) and apply `defaults`. After completing each stage (and after uploading), update `episodes/state.json` and commit/push it back to `main`.
+
 ### Step 1 — Script
 Draft the 6-act Master Script using `prompts/01_script_master_prompt.md` and `config/episode_template.md` (~1,100 words, ~7:30–8:30, 5 chapter cards, unified end card, TTS-ready track at bottom). Verify all financial math.
 

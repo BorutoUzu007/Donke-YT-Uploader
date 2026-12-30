@@ -1,0 +1,177 @@
+{
+  "series": "Donke Finance",
+  "cadence_days": 2,
+  "defaults": {
+    "resolution": "1920x1080",
+    "fps": 20,
+    "burned_in_captions": false,
+    "language": "en",
+    "privacy_status": "private",
+    "made_for_kids": false,
+    "contains_synthetic_media": true,
+    "category_id": "",
+    "playlist_id": "",
+    "tts_mode": "local_audio_cpp_thaddeus",
+    "tts_notes": "Semi-auto default: draft script + SRT, synthesize Thaddeus WAV locally with D:\\audio.cpp (fish-audio-s2-pro-q8_0.gguf, seed 42), upload WAV to Google Drive, then align/render/upload."
+  },
+  "next_episode_number": 4,
+  "episodes": [
+    {
+      "episode": 1,
+      "slug": "ep01_intro",
+      "title": "Episode 1 (prior to repo automation)",
+      "status": "external",
+      "youtube_id": "",
+      "youtube_url": ""
+    },
+    {
+      "episode": 2,
+      "slug": "ep02_what_is_a_stock",
+      "title": "Episode 2 — What Is a Stock? (Bucky's Carrot Juice & Mr. Market)",
+      "status": "external",
+      "youtube_id": "",
+      "youtube_url": ""
+    },
+    {
+      "episode": 3,
+      "slug": "ep03_index_funds",
+      "title": "Why 90% of Pros Lose to This One Boring Click (Index Funds Explained)",
+      "topic": "Index Funds — Buy the Whole Farm at Once",
+      "status": "uploaded_private",
+      "runtime": "8:25",
+      "resolution": "1920x1080",
+      "script_path": "episodes/ep03_index_funds/episode3_index_funds.js",
+      "srt_path": "episodes/ep03_index_funds/episode3_index_funds.srt",
+      "metadata_path": "episodes/ep03_index_funds/metadata.json",
+      "thumbnail_path": "episodes/ep03_index_funds/thumbnail.jpg",
+      "drive_wav_url": "https://drive.google.com/file/d/1_mfn6UrCbAV6BnKqzZVkaoR9yZWoy9yY/view?usp=drivesdk",
+      "youtube_id": "CikXh7tFlsI",
+      "youtube_url": "https://youtu.be/CikXh7tFlsI",
+      "studio_url": "https://studio.youtube.com/video/CikXh7tFlsI/edit",
+      "caption_track_id": "AUieDaaVnM_a0M3JWqqRjElqUekn3oa4GZIZKo3RKQSazXQsd--p7s1D",
+      "uploaded_at": "2026-12-27T06:37:59Z"
+    }
+  ],
+  "queue": [
+    {
+      "episode": 4,
+      "slug": "ep04_compound_interest",
+      "topic": "Compound Interest — The $500,000 Waiting Trap",
+      "hook_from_previous": "Donke only put in $72,000 over 30 years—where did the extra $224,000 come from, and why does waiting 10 years cost ~$500,000?",
+      "status": "planned",
+      "stages": {
+        "script": false,
+        "tts_wav": false,
+        "aligned_srt": false,
+        "rendered_mp4": false,
+        "thumbnail": false,
+        "uploaded": false
+      },
+      "drive_wav_url": "",
+      "youtube_id": "",
+      "youtube_url": ""
+    },
+    {
+      "episode": 5,
+      "slug": "ep05_inflation",
+      "topic": "Inflation — Why Cash Under the Mattress Quietly Melts",
+      "status": "planned",
+      "stages": {
+        "script": false,
+        "tts_wav": false,
+        "aligned_srt": false,
+        "rendered_mp4": false,
+        "thumbnail": false,
+        "uploaded": false
+      },
+      "drive_wav_url": "",
+      "youtube_id": "",
+      "youtube_url": ""
+    },
+    {
+      "episode": 6,
+      "slug": "ep06_emergency_fund",
+      "topic": "Emergency Funds — Why Donke Keeps Boring Cash Before Buying Stocks",
+      "status": "planned",
+      "stages": {
+        "script": false,
+        "tts_wav": false,
+        "aligned_srt": false,
+        "rendered_mp4": false,
+        "thumbnail": false,
+        "uploaded": false
+      },
+      "drive_wav_url": "",
+      "youtube_id": "",
+      "youtube_url": ""
+    },
+    {
+      "episode": 7,
+      "slug": "ep07_tax_advantaged_accounts",
+      "topic": "Tax-Sheltered Accounts — Stopping the Tax Bucket Leak",
+      "status": "planned",
+      "stages": {
+        "script": false,
+        "tts_wav": false,
+        "aligned_srt": false,
+        "rendered_mp4": false,
+        "thumbnail": false,
+        "uploaded": false
+      },
+      "drive_wav_url": "",
+      "youtube_id": "",
+      "youtube_url": ""
+    },
+    {
+      "episode": 8,
+      "slug": "ep08_bonds_and_allocation",
+      "topic": "Bonds & Asset Allocation — Adding Shock Absorbers to the Farm",
+      "status": "planned",
+      "stages": {
+        "script": false,
+        "tts_wav": false,
+        "aligned_srt": false,
+        "rendered_mp4": false,
+        "thumbnail": false,
+        "uploaded": false
+      },
+      "drive_wav_url": "",
+      "youtube_id": "",
+      "youtube_url": ""
+    },
+    {
+      "episode": 9,
+      "slug": "ep09_market_timing_myth",
+      "topic": "Why Waiting for the Crash Usually Loses (Time in Market vs. Timing)",
+      "status": "planned",
+      "stages": {
+        "script": false,
+        "tts_wav": false,
+        "aligned_srt": false,
+        "rendered_mp4": false,
+        "thumbnail": false,
+        "uploaded": false
+      },
+      "drive_wav_url": "",
+      "youtube_id": "",
+      "youtube_url": ""
+    },
+    {
+      "episode": 10,
+      "slug": "ep10_high_interest_debt",
+      "topic": "Credit Cards & High-Interest Debt — Reverse Compound Interest",
+      "status": "planned",
+      "stages": {
+        "script": false,
+        "tts_wav": false,
+        "aligned_srt": false,
+        "rendered_mp4": false,
+        "thumbnail": false,
+        "uploaded": false
+      },
+      "drive_wav_url": "",
+      "youtube_id": "",
+      "youtube_url": ""
+    }
+  ]
+}
